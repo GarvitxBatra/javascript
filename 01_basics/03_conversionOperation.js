@@ -60,5 +60,16 @@ console.log(1 + "2")
 console.log("1" + "2")
 console.log(1 + "2" + 2)
 console.log(1 + 2 + "2")
-console.log(4 - 7 + "9" + "33")
-console.log('10' - 8 + "3")
+
+
+// code should be like anyone can understand that just by watching
+
+console.log(+true);
+onslotchange.log(+"");
+
+// js has these type of items too but they are not recomended to use
+
+
+
+// after this you should study prefix and postfix from mdn
+// link - https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Increment
