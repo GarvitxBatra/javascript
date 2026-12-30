@@ -20,3 +20,5 @@ let isLoggedIn = false
 console.log(typeof "garvit") //string
 console.log(typeof null) // object
 console.log(typeof undefined) //undefined
+
+

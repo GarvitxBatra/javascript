@@ -30,8 +30,9 @@ console.log(valueInNumber)
 
 let isLoggedIn = "1"
 
-let booleanIsLoggedIn = boolean(isLoggedIn)
+let booleanIsLoggedIn = Boolean(isLoggedIn)
 console.log(booleanIsLoggedIn)
+console.log()
 
 // 1 => true
 // 0 => false
@@ -39,3 +40,25 @@ console.log(booleanIsLoggedIn)
 // "garvit" => true
 
 
+// ******************  operations *****************
+
+let int = 3
+let negint = -int
+console.log(negint)
+
+
+console.log(2+2)
+console.log(2-2)  
+console.log(2*2)
+console.log(2**2)
+console.log(2/2)
+console.log(2 % 2)
+
+
+console.log("1" + 2)
+console.log(1 + "2")
+console.log("1" + "2")
+console.log(1 + "2" + 2)
+console.log(1 + 2 + "2")
+console.log(4 - 7 + "9" + "33")
+console.log('10' - 8 + "3")
