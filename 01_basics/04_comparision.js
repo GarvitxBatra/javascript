@@ -37,4 +37,22 @@ console.log(undefined > 0);
 
 // difference between == and ===
 
-//in == only value is cheacked but in === value as well as data type is also cheaked
+//in == only value is cheacked but in === value as well as data type is also checked 
+
+// it is prefered to use === in any code which maked more sence if we use typesript
+
+// so in case of typescript we generally use "triple-equal's-too"(===)
+
+
+
+// me garvit batra hwo is using all this as an artish and doing what ever he wants 
+
+
+// two types of data types
+
+// a) Primitive
+// types :string , number , boolean , null , undefined , symbol (to make variable unique) , BigInt
+
+// b) Reference (Non -Primitive)
+// types : Array , objects , Functions   
+                                                                                 
